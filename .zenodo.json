@@ -1,0 +1,55 @@
+{
+  "title": "Exact Rational Discharging and Code-Packing Lower Bounds on Hypercube Decycling Numbers (Q_9 to Q_13)",
+  "upload_type": "software",
+  "description": "Elementary structural proof, exact rational discharging certificates (2,937 local degree profiles), unit-RUP DRAT traces (855 lines), reproduced upper-bound induced-forest witnesses, and zero-dependency Python verification establishing lower bounds on the decycling number phi(Q_n) of the binary hypercube Q_n (equivalently, maximum induced forest order f(Q_n) = 2^n - phi(Q_n) and minimum (n - 1)-neighbor bootstrap percolation sets): phi(Q_9) >= 232 (f <= 280), phi(Q_10) >= 466 (f <= 558), phi(Q_11) >= 941 (f <= 1107), phi(Q_12) >= 1890 (f <= 2206), and phi(Q_13) >= 3808 (f <= 4384). These improve on the Pike (2003) / Zou (2006) Table 2.2 baseline (226, 457, 923, 1863, 3756) by +6, +9, +18, +27, and +52. Using peer-reviewed A(n, 4) upper bounds from Best et al. (1978) for n = 9, 10, 13 and Ostergard, Baicheva, and Kolev (1999) for n = 11, 12; substituting only the currently Lean-certified fallback bounds on leapsinbounds.org (A(11, 4) <= 80, A(12, 4) <= 160) yields phi(Q_11) >= 937 (f <= 1111) and phi(Q_12) >= 1883 (f <= 2213). Disclosure: the September 2026 BAINSA uphill-paths problem P2 stated an unpublished bound U(Q_9) >= 2368, which equals 512 + 8 * 232 under the relation U(Q_9) >= 512 + 8 * phi(Q_9); accordingly, phi(Q_9) >= 232 is framed as the first public proof located, while Q_10 through Q_13 are novel improvements over all located public literature. The included Q_8 to Q_13 induced-forest witnesses are reproductions of known Pike (2003) upper bounds.",
+  "creators": [
+    {
+      "name": "Lyle, Wayde",
+      "affiliation": "Independent (Isle of Man)",
+      "orcid": "0009-0002-3379-4540"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "hypercube",
+    "decycling number",
+    "feedback vertex set",
+    "maximum induced forest",
+    "discharging method",
+    "binary error-correcting codes",
+    "bootstrap percolation",
+    "exact rational certificate"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1109/TIT.1978.1055827",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1109/18.761273",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1007/s00373-003-0529-9",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.7155/jgaa.00567",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.1109/TIT.1980.1056269",
+      "relation": "cites",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "10.48550/arXiv.1506.04686",
+      "relation": "cites",
+      "scheme": "doi"
+    }
+  ]
+}

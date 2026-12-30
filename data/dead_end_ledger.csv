@@ -1,0 +1,19 @@
+run,graph,prior_lb,prior_ub,lb,ub,forest_lb,forest_ub,outcome
+control,Q8,112,112,112,112,144,144,known optimum reproduced
+corruption,Q8,112,112,,,,,rejected after replacing 0 with 3 at constant order
+initial,Q9,226,236,229,236,276,283,loose degree sum relaxation superseded
+initial,Q10,457,472,463,472,552,561,loose degree sum relaxation superseded
+initial,Q11,923,952,934,952,1096,1114,loose degree sum relaxation superseded
+initial,Q12,1863,1904,1881,1904,2192,2215,loose degree sum relaxation superseded
+initial,Q13,3756,3840,3790,3840,4352,4402,loose degree sum relaxation superseded
+final,Q9,226,236,232,236,276,280,strict table improvement by 6
+final,Q10,457,472,466,472,552,558,strict table improvement by 9
+final,Q11,923,952,941,952,1096,1107,strict table improvement by 18
+final,Q12,1863,1904,1890,1904,2192,2206,strict table improvement by 27
+final,Q13,3756,3840,3808,3840,4352,4384,strict table improvement by 52
+exhaustive_control,Q4,6,6,6,6,10,10,65536 masks and 25015 induced forests
+mutation,Q9,226,236,,,,,233 substituted for 232 rejected on rounding
+mutation,Q9,226,236,,,,,altered C rejected on certificate mismatch
+mutation,Q9,226,236,,,,,missing CNF pair rejected
+mutation,Q9,226,236,,,,,empty clause without derivation rejected
+mutation,Q9,226,236,,,,,duplicate witness vertex rejected
